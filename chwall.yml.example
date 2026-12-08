@@ -8,6 +8,8 @@ bing:
   - de-DE
   - ja-JP
 general:
+  # Interface language: system, en, ru
+  language: system
   # Desktop environment: gnome, xfce, mate, sway, feh, plasma
   desktop: gnome
   shared:

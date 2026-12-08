@@ -1,0 +1,871 @@
+# Russian translations for Chwall.
+# Copyright (C) 2026 Chwall volunteers
+# This file is distributed under the same license as the Chwall package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Chwall 0.7.3\n"
+"Report-Msgid-Bugs-To: bugs@depar.is\n"
+"POT-Creation-Date: 2026-12-07 14:40+0300\n"
+"PO-Revision-Date: 2026-12-07 14:40+0300\n"
+"Last-Translator: Chwall volunteers\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: chwall/gui/app.py:44 chwall/gui/app.py:200 chwall/gui/indicator.py:113
+#: chwall/gui/preferences.py:158
+msgid "Preferences"
+msgstr "Настройки"
+
+#: chwall/gui/app.py:56
+msgid ""
+"Wallpapers list may be built again. It may take a long time if you have a "
+"lot of sources enabled. Please be patient."
+msgstr ""
+"Список обоев может быть создан заново. Если включено много источников, это "
+"займёт продолжительное время. Подождите."
+
+#: chwall/gui/app.py:69 chwall/gui/icon.py:81 chwall/gui/indicator.py:76
+#: chwall/utils.py:426
+msgid "Previous wallpaper"
+msgstr "Предыдущие обои"
+
+#: chwall/gui/app.py:81 chwall/gui/icon.py:74 chwall/gui/indicator.py:72
+#: chwall/utils.py:424
+msgid "Next wallpaper"
+msgstr "Следующие обои"
+
+#: chwall/gui/app.py:90
+msgid "Stop daemon and erase pending list"
+msgstr "Остановить службу и очистить очередь"
+
+#: chwall/gui/app.py:113 chwall/gui/icon.py:105 chwall/gui/indicator.py:94
+#: chwall/utils.py:430
+msgid "Put on block list"
+msgstr "Добавить в чёрный список"
+
+#: chwall/gui/app.py:128 chwall/gui/app.py:133 chwall/gui/icon.py:55
+#: chwall/gui/indicator.py:41 chwall/client.py:190
+msgid "Current wallpaper is not managed by Chwall"
+msgstr "Текущие обои не управляются Chwall"
+
+#: chwall/gui/app.py:139 chwall/gui/app.py:257 chwall/gui/icon.py:93
+#: chwall/gui/indicator.py:84
+msgid "Already a favorite"
+msgstr "Уже в избранном"
+
+#: chwall/gui/app.py:142 chwall/gui/icon.py:88 chwall/gui/indicator.py:81
+#: chwall/utils.py:428
+msgid "Save as favorite"
+msgstr "Сохранить в избранное"
+
+#: chwall/gui/app.py:148 chwall/gui/icon.py:99 chwall/gui/indicator.py:90
+msgid "Error accessing the favorites folder"
+msgstr "Ошибка доступа к папке избранного"
+
+#: chwall/gui/app.py:191
+msgid "Display an icon in the system tray"
+msgstr "Показывать значок в системном лотке"
+
+#: chwall/gui/app.py:204 chwall/gui/icon.py:136 chwall/gui/indicator.py:121
+msgid "About Chwall"
+msgstr "О Chwall"
+
+#: chwall/gui/app.py:228 chwall/gui/icon.py:40 chwall/gui/indicator.py:143
+msgid "Stop daemon"
+msgstr "Остановить службу"
+
+#: chwall/gui/app.py:233 chwall/gui/icon.py:36 chwall/gui/indicator.py:138
+msgid "Start daemon"
+msgstr "Запустить службу"
+
+#: chwall/gui/icon.py:112 chwall/gui/indicator.py:101
+msgid "Open main window"
+msgstr "Открыть главное окно"
+
+#: chwall/gui/icon.py:120 chwall/gui/indicator.py:108
+msgid "Always display this icon"
+msgstr "Всегда показывать этот значок"
+
+#: chwall/gui/icon.py:130 chwall/gui/indicator.py:117
+msgid "Report a bug"
+msgstr "Сообщить об ошибке"
+
+#: chwall/gui/indicator.py:62
+msgid "Daemon status"
+msgstr "Состояние службы"
+
+#: chwall/gui/indicator.py:125
+msgid "Quit"
+msgstr "Выход"
+
+#: chwall/gui/preferences.py:166 chwall/fetcher/wallhaven.py:100
+msgid "General"
+msgstr "Общие"
+
+#: chwall/gui/preferences.py:168
+msgid "Pictures sources"
+msgstr "Источники изображений"
+
+#: chwall/gui/preferences.py:170
+msgid "Advanced"
+msgstr "Дополнительно"
+
+#: chwall/gui/preferences.py:198
+msgid "Wallpaper width"
+msgstr "Ширина обоев"
+
+#: chwall/gui/preferences.py:200
+msgid "Number of item to retrieve"
+msgstr "Количество загружаемых элементов"
+
+#: chwall/gui/preferences.py:202
+msgid "Collections"
+msgstr "Коллекции"
+
+#: chwall/gui/preferences.py:204
+msgid "API access key"
+msgstr "Ключ доступа API"
+
+#: chwall/gui/preferences.py:206
+msgid "Search query"
+msgstr "Поисковый запрос"
+
+#: chwall/gui/preferences.py:262
+msgid "Enable"
+msgstr "Включить"
+
+#: chwall/gui/preferences.py:490 chwall/gui/preferences.py:840
+msgid "Remove"
+msgstr "Удалить"
+
+#: chwall/gui/preferences.py:495
+msgid "Add"
+msgstr "Добавить"
+
+#: chwall/gui/preferences.py:518
+msgid "Select a file"
+msgstr "Выберите файл"
+
+#: chwall/gui/preferences.py:554
+msgid "System default"
+msgstr "Системный язык"
+
+#: chwall/gui/preferences.py:559
+msgid "Interface language (restart required)"
+msgstr "Язык интерфейса (требуется перезапуск)"
+
+#: chwall/gui/preferences.py:565
+msgid "Display notification when wallpaper changes"
+msgstr "Показывать уведомление при смене обоев"
+
+#: chwall/gui/preferences.py:573
+msgid "Time between each wallpaper change"
+msgstr "Интервал смены обоев"
+
+#: chwall/gui/preferences.py:582
+msgid "Use Feh application"
+msgstr "Использовать приложение Feh"
+
+#: chwall/gui/preferences.py:584
+msgid "Desktop environment"
+msgstr "Среда рабочего стола"
+
+#: chwall/gui/preferences.py:589
+msgid "Shared background path"
+msgstr "Путь к общему фону"
+
+#: chwall/gui/preferences.py:594
+msgid "Blur shared background"
+msgstr "Размывать общий фон"
+
+#: chwall/gui/preferences.py:599
+msgid "Favorites folder"
+msgstr "Папка избранного"
+
+#: chwall/gui/preferences.py:600
+msgid "Select a folder"
+msgstr "Выберите папку"
+
+#: chwall/gui/preferences.py:611
+msgid ""
+"\n"
+"You have two options to launch Chwall daemon when your user session starts:\n"
+"  - with an XDG autostart application file;\n"
+"  - with a systemd service file (you need to install it first).\n"
+"\n"
+"If you don't know what to do, XDG autostart should be the safest choice,\n"
+"as it is the more classical way of doing so.\n"
+msgstr ""
+"\n"
+"При запуске сеанса службу Chwall можно запускать двумя способами:\n"
+"  - через файл автозапуска XDG;\n"
+"  - через файл службы systemd (сначала его нужно установить).\n"
+"\n"
+"Если не знаете, что выбрать, используйте автозапуск XDG — это наиболее\n"
+"распространённый способ.\n"
+
+#: chwall/gui/preferences.py:622
+msgid ""
+"Launch Chwall daemon with an XDG autostart file when your session starts"
+msgstr "Запускать службу Chwall через автозапуск XDG при входе в сеанс"
+
+#: chwall/gui/preferences.py:662
+msgid "Install the systemd service file before using it to start Chwall daemon"
+msgstr "Установите файл службы systemd перед запуском службы Chwall"
+
+#: chwall/gui/preferences.py:664
+msgid "Create"
+msgstr "Создать"
+
+#: chwall/gui/preferences.py:678
+msgid "Launch Chwall daemon with systemd when your session starts"
+msgstr "Запускать службу Chwall через systemd при входе в сеанс"
+
+#: chwall/gui/preferences.py:700
+msgid "Behavior"
+msgstr "Поведение"
+
+#: chwall/gui/preferences.py:707 chwall/gui/preferences.py:890
+msgid "Daemon"
+msgstr "Служба"
+
+#: chwall/gui/preferences.py:720
+msgid "Fetch a new wallpapers list the next time wallpaper change"
+msgstr "Загрузить новый список при следующей смене обоев"
+
+#: chwall/gui/preferences.py:721
+msgid "Empty current pending list"
+msgstr "Очистить текущую очередь"
+
+#: chwall/gui/preferences.py:742
+msgid "Cache cleanup"
+msgstr "Очистка кэша"
+
+#: chwall/gui/preferences.py:781
+msgid "Clear broken pictures"
+msgstr "Удалить повреждённые изображения"
+
+#: chwall/gui/preferences.py:799
+msgid "Clear picture cache"
+msgstr "Очистить кэш изображений"
+
+#: chwall/gui/preferences.py:813
+msgid "X Display in use"
+msgstr "Используемый дисплей X"
+
+#: chwall/gui/preferences.py:839
+msgid "Remove systemd service file"
+msgstr "Удалить файл службы systemd"
+
+#: chwall/gui/preferences.py:851
+msgid "Log level"
+msgstr "Уровень журналирования"
+
+#: chwall/gui/preferences.py:863
+msgid "Blur radius of shared background"
+msgstr "Радиус размытия общего фона"
+
+#: chwall/gui/preferences.py:867
+msgid "Use a monochrome status icon"
+msgstr "Использовать монохромный значок состояния"
+
+#: chwall/gui/preferences.py:872
+msgid "Command to start your web browser"
+msgstr "Команда запуска браузера"
+
+#: chwall/gui/preferences.py:883
+msgid "Cache management"
+msgstr "Управление кэшем"
+
+#: chwall/gui/preferences.py:897
+msgid "Others"
+msgstr "Прочее"
+
+#: chwall/gui/shared.py:140 chwall/utils.py:355 chwall/utils.py:420
+msgid "Wallpaper Changer"
+msgstr "Смена обоев"
+
+#: chwall/gui/shared.py:142
+msgid "Chwall is released under the WTFPL"
+msgstr "Chwall распространяется по лицензии WTFPL"
+
+#: chwall/fetcher/bing.py:46 chwall/fetcher/wikiart.py:96
+msgid "Locales"
+msgstr "Языки"
+
+#: chwall/fetcher/local.py:39 chwall/client.py:194
+msgid "Local wallpaper"
+msgstr "Локальные обои"
+
+#: chwall/fetcher/local.py:48
+msgid "Local files"
+msgstr "Локальные файлы"
+
+#: chwall/fetcher/local.py:52
+msgid "Wallpaper repositories"
+msgstr "Каталоги обоев"
+
+#: chwall/fetcher/local.py:55
+msgid "Include favorites wallpapers"
+msgstr "Включать избранные обои"
+
+#: chwall/fetcher/pexels.py:19
+msgid "An ‘access_key’ param is required to fetch pictures from Pexels."
+msgstr "Для загрузки изображений с Pexels требуется параметр ‘access_key’."
+
+#: chwall/fetcher/pexels.py:59 chwall/fetcher/wallhaven.py:58
+msgid "Landscape"
+msgstr "Альбомная"
+
+#: chwall/fetcher/pexels.py:60 chwall/fetcher/wallhaven.py:59
+msgid "Portrait"
+msgstr "Портретная"
+
+#: chwall/fetcher/pexels.py:61
+msgid "Square"
+msgstr "Квадратная"
+
+#: chwall/fetcher/reddit.py:34
+#, python-brace-format
+msgid "{title}, picked on {subreddit}"
+msgstr "{title}, найдено в {subreddit}"
+
+#: chwall/fetcher/reddit.py:48
+msgid "Fetcher for Reddit"
+msgstr "Загрузчик Reddit"
+
+#: chwall/fetcher/smashing.py:82
+msgid "Select wallpapers with or without calendar"
+msgstr "Выбирать обои с календарём или без него"
+
+#: chwall/fetcher/smashing.py:85
+msgid "Both"
+msgstr "Оба варианта"
+
+#: chwall/fetcher/smashing.py:86
+msgid "With"
+msgstr "С календарём"
+
+#: chwall/fetcher/smashing.py:87
+msgid "Without"
+msgstr "Без календаря"
+
+#: chwall/fetcher/smashing.py:92
+msgid "Select only wallpapers for current month"
+msgstr "Выбирать обои только для текущего месяца"
+
+#: chwall/fetcher/unsplash.py:19
+msgid ""
+"Unsplash has discontinued their RSS feed. Thus an ‘access_key’ param is now "
+"required."
+msgstr "Unsplash отключил RSS-ленту. Теперь требуется параметр ‘access_key’."
+
+#: chwall/fetcher/unsplash.py:41 chwall/wallpaper.py:478
+msgid "Picture"
+msgstr "Изображение"
+
+#: chwall/fetcher/unsplash.py:76
+msgid "Low"
+msgstr "Низкий"
+
+#: chwall/fetcher/unsplash.py:77
+msgid "High"
+msgstr "Высокий"
+
+#: chwall/fetcher/unsplash.py:80 chwall/fetcher/wallhaven.py:95
+msgid "Content filtering"
+msgstr "Фильтрация содержимого"
+
+#: chwall/fetcher/unsplash.py:85
+msgid "Complementary query"
+msgstr "Дополнительный запрос"
+
+#: chwall/fetcher/wallhaven.py:53
+msgid "Wallpaper height"
+msgstr "Высота обоев"
+
+#: chwall/fetcher/wallhaven.py:65
+msgid "Ratio"
+msgstr "Соотношение сторон"
+
+#: chwall/fetcher/wallhaven.py:69
+msgid "Main color"
+msgstr "Основной цвет"
+
+#: chwall/fetcher/wallhaven.py:74
+msgid "Relevance"
+msgstr "Релевантность"
+
+#: chwall/fetcher/wallhaven.py:75
+msgid "Random"
+msgstr "Случайно"
+
+#: chwall/fetcher/wallhaven.py:76
+msgid "Date Added"
+msgstr "Дата добавления"
+
+#: chwall/fetcher/wallhaven.py:77
+msgid "Views"
+msgstr "Просмотры"
+
+#: chwall/fetcher/wallhaven.py:78
+msgid "Favorites"
+msgstr "Избранное"
+
+#: chwall/fetcher/wallhaven.py:79
+msgid "Toplist"
+msgstr "Лучшие"
+
+#: chwall/fetcher/wallhaven.py:80
+msgid "Hot"
+msgstr "Популярные"
+
+#: chwall/fetcher/wallhaven.py:83
+msgid "Sorting order"
+msgstr "Порядок сортировки"
+
+#: chwall/fetcher/wallhaven.py:88
+msgid "SFW"
+msgstr "Безопасное"
+
+#: chwall/fetcher/wallhaven.py:89
+msgid "Sketchy"
+msgstr "Сомнительное"
+
+#: chwall/fetcher/wallhaven.py:90
+msgid "NSFW"
+msgstr "Для взрослых"
+
+#: chwall/fetcher/wallhaven.py:91
+msgid "Sketchy + NSFW"
+msgstr "Сомнительное + для взрослых"
+
+#: chwall/fetcher/wallhaven.py:92 chwall/fetcher/wallhaven.py:106
+msgid "All"
+msgstr "Все"
+
+#: chwall/fetcher/wallhaven.py:101
+msgid "Anime"
+msgstr "Аниме"
+
+#: chwall/fetcher/wallhaven.py:102
+msgid "People"
+msgstr "Люди"
+
+#: chwall/fetcher/wallhaven.py:103
+msgid "General + Anime"
+msgstr "Общие + аниме"
+
+#: chwall/fetcher/wallhaven.py:104
+msgid "Anime + People"
+msgstr "Аниме + люди"
+
+#: chwall/fetcher/wallhaven.py:105
+msgid "General + People"
+msgstr "Общие + люди"
+
+#: chwall/fetcher/wallhaven.py:109
+msgid "Categories"
+msgstr "Категории"
+
+#: chwall/fetcher/wikiart.py:21
+msgid "An ‘access_key’ param is required to fetch pictures from Wikiart."
+msgstr "Для загрузки изображений с WikiArt требуется параметр ‘access_key’."
+
+#: chwall/fetcher/wikiart.py:28
+msgid "A ‘secret_key’ param is required to fetch pictures from Wikiart."
+msgstr "Для загрузки изображений с WikiArt требуется параметр ‘secret_key’."
+
+#: chwall/fetcher/wikiart.py:41
+msgid ""
+"An error occured while authenticating your credentials with Wikiart. Please "
+"check again your access and secret keys."
+msgstr ""
+"Ошибка аутентификации в WikiArt. Проверьте ключи доступа и секретный ключ."
+
+#: chwall/fetcher/wikiart.py:80
+msgid "API secret key"
+msgstr "Секретный ключ API"
+
+#: chwall/utils.py:334
+msgid "Chwall Daemon"
+msgstr "Служба Chwall"
+
+#: chwall/utils.py:335
+msgid "Start Chwall Daemon"
+msgstr "Запустить службу Chwall"
+
+#: chwall/utils.py:422
+msgid "Main window of the Chwall wallpaper changer"
+msgstr "Главное окно программы смены обоев Chwall"
+
+#: chwall/wallpaper.py:35
+msgid "Fetching pictures addresses…"
+msgstr "Получение адресов изображений…"
+
+#: chwall/wallpaper.py:48
+#, python-brace-format
+msgid "Fetching pictures list from {name} - Attempt {number}"
+msgstr "Получение списка изображений из {name} — попытка {number}"
+
+#: chwall/wallpaper.py:58
+#, python-brace-format
+msgid ""
+"Catch {error} exception while retrieving images from {module}. Wait {time} "
+"seconds before retrying."
+msgstr ""
+"Ошибка {error} при получении изображений из {module}. Повтор через {time} с."
+
+#: chwall/wallpaper.py:73
+msgid "Switch to next picture provider or exit"
+msgstr "Перейти к следующему источнику или выйти"
+
+#: chwall/wallpaper.py:114 chwall/wallpaper.py:139 chwall/wallpaper.py:151
+#: chwall/wallpaper.py:166 chwall/wallpaper.py:197 chwall/wallpaper.py:215
+#: chwall/wallpaper.py:229
+msgid "No wallpaper path given"
+msgstr "Путь к обоям не указан"
+
+#: chwall/wallpaper.py:121
+msgid "Error while retrieving XFCE workspaces list"
+msgstr "Ошибка получения списка рабочих столов XFCE"
+
+#: chwall/wallpaper.py:130
+#, python-brace-format
+msgid "Error while trying to set XFCE wallpaper in {prop}"
+msgstr "Ошибка установки обоев XFCE в {prop}"
+
+#: chwall/wallpaper.py:210
+msgid "Error while calling feh"
+msgstr "Ошибка вызова feh"
+
+#: chwall/wallpaper.py:219
+#, python-brace-format
+msgid "screensaver {prop}"
+msgstr "хранитель экрана {prop}"
+
+#: chwall/wallpaper.py:299
+#, python-brace-format
+msgid ""
+"Catch {error} exception while downloading {picture}. Wait {time} seconds "
+"before retrying."
+msgstr "Ошибка {error} при загрузке {picture}. Повтор через {time} с."
+
+#: chwall/wallpaper.py:308
+#, python-brace-format
+msgid "Retry NOW to download {picture}"
+msgstr "Повторить загрузку {picture} сейчас"
+
+#: chwall/wallpaper.py:349
+msgid ""
+"Impossible to build a new road map. It may be caused by a temporarily "
+"network error. Please try again later."
+msgstr ""
+"Не удалось создать новую очередь. Возможна временная ошибка сети. Повторите "
+"позже."
+
+#: chwall/wallpaper.py:372
+msgid ""
+"Impossible to get any picture at this time. It may be caused by a "
+"temporarily network error. Please try again later."
+msgstr ""
+"Не удалось получить изображения. Возможна временная ошибка сети. Повторите "
+"позже."
+
+#: chwall/wallpaper.py:477
+#, python-brace-format
+msgid "{title} by {author}"
+msgstr "{title}, автор: {author}"
+
+#: chwall/wallpaper.py:480
+#, python-brace-format
+msgid "{title} (on {source})"
+msgstr "{title} (источник: {source})"
+
+#: chwall/daemon.py:82
+#, python-brace-format
+msgid "Last change was {seconds}s ago"
+msgstr "Последняя смена: {seconds} с назад"
+
+#: chwall/daemon.py:105 chwall/daemon.py:108
+msgid "Daemon stopped"
+msgstr "Служба остановлена"
+
+#: chwall/daemon.py:111
+msgid "Daemon started"
+msgstr "Служба запущена"
+
+#: chwall/daemon.py:247
+msgid "Exit signal received"
+msgstr "Получен сигнал выхода"
+
+#: chwall/daemon.py:252
+msgid "Cleaning up…"
+msgstr "Очистка…"
+
+#: chwall/daemon.py:293
+#, python-brace-format
+msgid "Starting Chwall Daemon v{version}…"
+msgstr "Запуск службы Chwall v{version}…"
+
+#: chwall/client.py:95
+msgid "Usage:"
+msgstr "Использование:"
+
+#: chwall/client.py:100
+msgid "or"
+msgstr "или"
+
+#: chwall/client.py:106
+msgid ""
+"\n"
+"Sadly, no specific help message for this subcommand yet.\n"
+msgstr ""
+"\n"
+"Для этой подкоманды пока нет отдельной справки.\n"
+
+#: chwall/client.py:114
+msgid "USAGE"
+msgstr "ИСПОЛЬЗОВАНИЕ"
+
+#: chwall/client.py:117
+msgid "COMMANDS"
+msgstr "КОМАНДЫ"
+
+#: chwall/client.py:124
+msgid ""
+"\n"
+"Display a systemd service file exemple, which can be used to\n"
+"automatically start chwall daemon when your user session starts.\n"
+"\n"
+"If ‘write’ is passed as second parameter, the resulting systemd service "
+"file\n"
+"will be saved in .config/systemd/user/\n"
+msgstr ""
+"\n"
+"Показать пример файла службы systemd для автоматического запуска\n"
+"службы Chwall при входе пользователя в сеанс.\n"
+"\n"
+"Если вторым параметром передан ‘write’, файл службы будет сохранён\n"
+"в .config/systemd/user/\n"
+
+#: chwall/client.py:141
+msgid ""
+"\n"
+"If no parameter is given, or with ‘print’ as a parameter, this command will\n"
+"display a launcher file example for your desktop, which can be used to "
+"start\n"
+"chwall main app from your desktop applications menu.\n"
+"\n"
+"If ‘write’ is passed as a parameter, the resulting desktop file\n"
+"will be saved in .local/share/applications/chwall-app.desktop\n"
+"\n"
+"If anything else is passed as a parameter, it will be taken as a file path "
+"and\n"
+"the resulting desktop file will be saved at this path.\n"
+msgstr ""
+"\n"
+"Без параметров или с параметром ‘print’ команда выводит пример файла\n"
+"запуска главного окна Chwall из меню приложений.\n"
+"\n"
+"С параметром ‘write’ файл будет сохранён в\n"
+".local/share/applications/chwall-app.desktop\n"
+"\n"
+"Любой другой параметр будет использован как путь сохранения файла.\n"
+
+#: chwall/client.py:168
+msgid ""
+"\n"
+"Directly open the chwall preferences window.\n"
+msgstr ""
+"\n"
+"Открыть окно настроек Chwall.\n"
+
+#: chwall/client.py:180
+msgid ""
+"\n"
+"Display the current wallpaper information.\n"
+"\n"
+"If the optional ‘open’ keyword is given, the original resource will be "
+"opened,\n"
+"using the best dedicated tool for it (web browser, picture viewer...).\n"
+msgstr ""
+"\n"
+"Показать сведения о текущих обоях.\n"
+"\n"
+"Если передан параметр ‘open’, исходный ресурс будет открыт подходящим\n"
+"приложением: браузером, просмотрщиком изображений и т. п.\n"
+
+#: chwall/client.py:208
+msgid ""
+"\n"
+"Add the current wallpaper on the block list to avoid it to be shown ever "
+"again\n"
+"and switch to the next wallpaper.\n"
+msgstr ""
+"\n"
+"Добавить текущие обои в чёрный список, чтобы больше их не показывать,\n"
+"и перейти к следующим обоям.\n"
+
+#: chwall/client.py:219
+msgid ""
+"\n"
+"Save a copy of the current wallpaper to not forget it and display it again\n"
+"later.\n"
+msgstr ""
+"\n"
+"Сохранить копию текущих обоев, чтобы не потерять их и показать позже.\n"
+
+#: chwall/client.py:229
+msgid "Unable to pick wallpaper this time. Please, try again."
+msgstr "Не удалось выбрать обои. Повторите попытку."
+
+#: chwall/client.py:236
+msgid ""
+"\n"
+"Switch to the next wallpaper.\n"
+"\n"
+"This command may be used, even if the daemon is not started to manually "
+"change\n"
+"the wallpaper.\n"
+msgstr ""
+"\n"
+"Перейти к следующим обоям.\n"
+"\n"
+"Команда работает и при остановленной службе, позволяя менять обои вручную.\n"
+
+#: chwall/client.py:248
+msgid ""
+"\n"
+"Switch to the previous wallpaper.\n"
+msgstr ""
+"\n"
+"Перейти к предыдущим обоям.\n"
+
+#: chwall/client.py:257
+msgid ""
+"\n"
+"Stop the chwall daemon.\n"
+msgstr ""
+"\n"
+"Остановить службу Chwall.\n"
+
+#: chwall/client.py:266
+msgid ""
+"\n"
+"Empty the current pending list to force chwall to fetch a new wallpapers "
+"list\n"
+"the next time it will change.\n"
+msgstr ""
+"\n"
+"Очистить текущую очередь, чтобы Chwall получил новый список обоев\n"
+"при следующей смене.\n"
+
+#: chwall/client.py:277
+msgid "No roadmap has been created yet"
+msgstr "Очередь ещё не создана"
+
+#: chwall/client.py:286
+msgid ""
+"\n"
+"Display the last displayed wallpapers. The most recent one is at the "
+"bottom.\n"
+"\n"
+"This command display only the upstream url of each wallpaper.\n"
+msgstr ""
+"\n"
+"Показать ранее использованные обои. Последние находятся внизу.\n"
+"\n"
+"Команда выводит только исходный URL каждого изображения.\n"
+
+#: chwall/client.py:298
+msgid ""
+"\n"
+"Display the next wallpapers, which will be shown in the future. The next one "
+"is\n"
+"at the top of the list.\n"
+"\n"
+"This command display only the upstream url of each wallpaper.\n"
+msgstr ""
+"\n"
+"Показать очередь будущих обоев. Следующие находятся вверху.\n"
+"\n"
+"Команда выводит только исходный URL каждого изображения.\n"
+
+#, python-brace-format
+#~ msgid "{number} cache entry has been removed."
+#~ msgid_plural "{number} cache entries have been removed."
+#~ msgstr[0] "Удалена {number} запись кэша."
+#~ msgstr[1] "Удалены {number} записи кэша."
+#~ msgstr[2] "Удалено {number} записей кэша."
+
+#, python-brace-format
+#~ msgid "{number} broken picture currently in cache"
+#~ msgid_plural "{number} broken pictures currently in cache"
+#~ msgstr[0] "В кэше {number} повреждённое изображение"
+#~ msgstr[1] "В кэше {number} повреждённых изображения"
+#~ msgstr[2] "В кэше {number} повреждённых изображений"
+
+#, python-brace-format
+#~ msgid "Picture cache use {size}"
+#~ msgstr "Кэш изображений занимает {size}"
+
+#, python-brace-format
+#~ msgid "{label}, taken in {location}"
+#~ msgstr "{label}, снято в {location}"
+
+#, python-brace-format
+#~ msgid "Fetcher {module_name} does not exist"
+#~ msgstr "Загрузчик {module_name} не существует"
+
+#, python-brace-format
+#~ msgid "Retry NOW to connect to {module_name}"
+#~ msgstr "Повторить подключение к {module_name} сейчас"
+
+#, python-brace-format
+#~ msgid "Remove {picture} as it's in block list"
+#~ msgstr "Удаление {picture}: изображение находится в чёрном списке"
+
+#, python-brace-format
+#~ msgid "Error while setting {desktop} {prop} property"
+#~ msgstr "Ошибка установки свойства {prop} для {desktop}"
+
+#, python-brace-format
+#~ msgid "Converting non RGB picture {path}"
+#~ msgstr "Преобразование изображения не-RGB {path}"
+
+#, python-brace-format
+#~ msgid "Last change was {minutes} minute and {seconds}s ago"
+#~ msgid_plural "Last change was {minutes} minutes and {seconds}s ago"
+#~ msgstr[0] "Последняя смена: {minutes} минуту {seconds} с назад"
+#~ msgstr[1] "Последняя смена: {minutes} минуты {seconds} с назад"
+#~ msgstr[2] "Последняя смена: {minutes} минут {seconds} с назад"
+
+#, python-brace-format
+#~ msgid "Next change in {minutes} minute and {seconds}s"
+#~ msgid_plural "Next change in {minutes} minutes and {seconds}s"
+#~ msgstr[0] "Следующая смена через {minutes} минуту {seconds} с"
+#~ msgstr[1] "Следующая смена через {minutes} минуты {seconds} с"
+#~ msgstr[2] "Следующая смена через {minutes} минут {seconds} с"
+
+#, python-brace-format
+#~ msgid "Next change in {seconds}s"
+#~ msgstr "Следующая смена через {seconds} с"
+
+#, python-brace-format
+#~ msgid "{daemon_state_label} (disabled)"
+#~ msgstr "{daemon_state_label} (отключена)"
+
+#, python-brace-format
+#~ msgid "Kill process {pid}"
+#~ msgstr "Завершение процесса {pid}"
+
+#, python-brace-format
+#~ msgid "Sending process {pid} signal {sid}"
+#~ msgstr "Отправка процессу {pid} сигнала {sid}"

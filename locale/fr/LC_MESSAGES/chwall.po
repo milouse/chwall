@@ -1,5 +1,5 @@
 # Chwall Translation Effort
-# Copyright (C) 2018-2024 Chwall volunteers
+# Copyright (C) 2018-2026 Chwall volunteers
 # This file is distributed under the same license as the Chwall package.
 # Automatically generated, 2019.
 #
@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Chwall 0.7.3\n"
 "Report-Msgid-Bugs-To: bugs@depar.is\n"
-"POT-Creation-Date: 2024-09-16 22:16+0200\n"
+"POT-Creation-Date: 2026-12-07 14:40+0300\n"
 "PO-Revision-Date: 2024-03-15 13:48+0100\n"
 "Last-Translator: Étienne Pflieger <etienne@pflieger.bzh>\n"
 "Language-Team: none\n"
@@ -142,7 +142,7 @@ msgstr "Requête"
 msgid "Enable"
 msgstr "Activer"
 
-#: chwall/gui/preferences.py:490 chwall/gui/preferences.py:830
+#: chwall/gui/preferences.py:490 chwall/gui/preferences.py:840
 msgid "Remove"
 msgstr "Supprimer"
 
@@ -154,39 +154,47 @@ msgstr "Ajouter"
 msgid "Select a file"
 msgstr "Sélectionner un fichier"
 
-#: chwall/gui/preferences.py:556
+#: chwall/gui/preferences.py:554
+msgid "System default"
+msgstr ""
+
+#: chwall/gui/preferences.py:559
+msgid "Interface language (restart required)"
+msgstr ""
+
+#: chwall/gui/preferences.py:565
 msgid "Display notification when wallpaper changes"
 msgstr "Montrer une notification lorsque le fond d’écran est changé"
 
-#: chwall/gui/preferences.py:564
+#: chwall/gui/preferences.py:573
 msgid "Time between each wallpaper change"
 msgstr "Délai entre chaque changement de fond d’écran"
 
-#: chwall/gui/preferences.py:572
+#: chwall/gui/preferences.py:582
 msgid "Use Feh application"
 msgstr "Utiliser l’application Feh"
 
-#: chwall/gui/preferences.py:574
+#: chwall/gui/preferences.py:584
 msgid "Desktop environment"
 msgstr "Environnement de bureau"
 
-#: chwall/gui/preferences.py:579
+#: chwall/gui/preferences.py:589
 msgid "Shared background path"
 msgstr "Chemin vers le fond d’écran partagé"
 
-#: chwall/gui/preferences.py:584
+#: chwall/gui/preferences.py:594
 msgid "Blur shared background"
 msgstr "Flouter le fond d’écran partagé"
 
-#: chwall/gui/preferences.py:589
+#: chwall/gui/preferences.py:599
 msgid "Favorites folder"
 msgstr "Dossier des favoris"
 
-#: chwall/gui/preferences.py:590
+#: chwall/gui/preferences.py:600
 msgid "Select a folder"
 msgstr "Sélectionner un dossier"
 
-#: chwall/gui/preferences.py:601
+#: chwall/gui/preferences.py:611
 msgid ""
 "\n"
 "You have two options to launch Chwall daemon when your user session starts:\n"
@@ -206,105 +214,86 @@ msgstr ""
 "choix le plus\n"
 "sûr, comme il s’agit de la manière classique de procéder.\n"
 
-#: chwall/gui/preferences.py:612
+#: chwall/gui/preferences.py:622
 msgid ""
 "Launch Chwall daemon with an XDG autostart file when your session starts"
 msgstr ""
 "Démarrer le service de Chwall avec un lanceur d’application XDG lorsque "
 "votre session démarre"
 
-#: chwall/gui/preferences.py:652
+#: chwall/gui/preferences.py:662
 msgid "Install the systemd service file before using it to start Chwall daemon"
 msgstr ""
 "Installer le service systemd avant de pouvoir l’utiliser pour démarrer le "
 "service Chwall"
 
-#: chwall/gui/preferences.py:654
+#: chwall/gui/preferences.py:664
 msgid "Create"
 msgstr "Créer"
 
-#: chwall/gui/preferences.py:668
+#: chwall/gui/preferences.py:678
 msgid "Launch Chwall daemon with systemd when your session starts"
 msgstr ""
 "Démarrer le service de Chwall avec systemd lorsque votre session démarre"
 
-#: chwall/gui/preferences.py:690
+#: chwall/gui/preferences.py:700
 msgid "Behavior"
 msgstr "Comportement"
 
-#: chwall/gui/preferences.py:697 chwall/gui/preferences.py:880
+#: chwall/gui/preferences.py:707 chwall/gui/preferences.py:890
 msgid "Daemon"
 msgstr "Tâche de fond"
 
-#: chwall/gui/preferences.py:710
+#: chwall/gui/preferences.py:720
 msgid "Fetch a new wallpapers list the next time wallpaper change"
 msgstr ""
 "Récupère une nouvelle liste de fonds d’écran lors du prochain changement"
 
-#: chwall/gui/preferences.py:711
+#: chwall/gui/preferences.py:721
 msgid "Empty current pending list"
 msgstr "Vider la liste d’attente courante"
 
-#: chwall/gui/preferences.py:722
-#, python-brace-format
-msgid "{number} cache entry has been removed."
-msgid_plural "{number} cache entries have been removed."
-msgstr[0] "{number} entrée du cache a été supprimée."
-msgstr[1] "{number} entrées du cache ont été supprimées."
-
-#: chwall/gui/preferences.py:732
+#: chwall/gui/preferences.py:742
 msgid "Cache cleanup"
 msgstr "Nettoyage du cache"
 
-#: chwall/gui/preferences.py:757 chwall/gui/preferences.py:765
-#, python-brace-format
-msgid "{number} broken picture currently in cache"
-msgid_plural "{number} broken pictures currently in cache"
-msgstr[0] "{number} image cassée actuellement dans le cache"
-msgstr[1] "{number} images cassées actuellement dans le cache"
-
-#: chwall/gui/preferences.py:771
+#: chwall/gui/preferences.py:781
 msgid "Clear broken pictures"
 msgstr "Nettoyer les entrées cassées du cache"
 
-#: chwall/gui/preferences.py:784 chwall/gui/preferences.py:788
-#, python-brace-format
-msgid "Picture cache use {size}"
-msgstr "Le cache des images utilise {size}"
-
-#: chwall/gui/preferences.py:789
+#: chwall/gui/preferences.py:799
 msgid "Clear picture cache"
 msgstr "Vider le cache des images"
 
-#: chwall/gui/preferences.py:803
+#: chwall/gui/preferences.py:813
 msgid "X Display in use"
 msgstr "Affichage X à utiliser"
 
-#: chwall/gui/preferences.py:829
+#: chwall/gui/preferences.py:839
 msgid "Remove systemd service file"
 msgstr "Supprimer le fichier de service systemd"
 
-#: chwall/gui/preferences.py:841
+#: chwall/gui/preferences.py:851
 msgid "Log level"
 msgstr "Niveau de journalisation"
 
-#: chwall/gui/preferences.py:853
+#: chwall/gui/preferences.py:863
 msgid "Blur radius of shared background"
 msgstr "Rayon de floutage du fond d’écran partagé"
 
-#: chwall/gui/preferences.py:857
+#: chwall/gui/preferences.py:867
 msgid "Use a monochrome status icon"
 msgstr "Utiliser une icône monochrome dans la zone de notification"
 
-#: chwall/gui/preferences.py:862
+#: chwall/gui/preferences.py:872
 msgid "Command to start your web browser"
 msgstr "Commande pour lancer votre navigateur web"
 
-#: chwall/gui/preferences.py:873
+#: chwall/gui/preferences.py:883
 msgid "Cache management"
 msgstr "Gestion du cache"
 
-#: chwall/gui/preferences.py:887
+#: chwall/gui/preferences.py:897
 msgid "Others"
 msgstr "Autres"
 
@@ -390,14 +379,9 @@ msgstr ""
 "Unsplash a arrêté de fournir un flux RSS. De ce fait, le paramètre "
 "‘access_key’ est désormais requis."
 
-#: chwall/fetcher/unsplash.py:41 chwall/wallpaper.py:468
+#: chwall/fetcher/unsplash.py:41 chwall/wallpaper.py:478
 msgid "Picture"
 msgstr "Image"
-
-#: chwall/fetcher/unsplash.py:50
-#, python-brace-format
-msgid "{label}, taken in {location}"
-msgstr "{label}, prise à {location}"
 
 #: chwall/fetcher/unsplash.py:76
 msgid "Low"
@@ -543,11 +527,6 @@ msgstr "Fenêtre principale du changeur de fond d’écran Chwall"
 msgid "Fetching pictures addresses…"
 msgstr "Récupération des adresses des images…"
 
-#: chwall/wallpaper.py:43
-#, python-brace-format
-msgid "Fetcher {module_name} does not exist"
-msgstr "Le récupérateur {module_name} n’existe pas"
-
 #: chwall/wallpaper.py:48
 #, python-brace-format
 msgid "Fetching pictures list from {name} - Attempt {number}"
@@ -562,22 +541,13 @@ msgstr ""
 "Récupération de l’exception {error} durant la récupération des images pour "
 "{module}. Attente de {time} secondes avant de réessayer."
 
-#: chwall/wallpaper.py:71
-#, python-brace-format
-msgid "Retry NOW to connect to {module_name}"
-msgstr "Essaye MAINTENANT de se connecter à {module_name}"
-
 #: chwall/wallpaper.py:73
 msgid "Switch to next picture provider or exit"
 msgstr "Passe au fournisseur d’images suivant ou quitte"
 
-#: chwall/wallpaper.py:97
-#, python-brace-format
-msgid "Remove {picture} as it's in block list"
-msgstr "Supprime {picture} comme elle est sur la liste de blocage"
-
 #: chwall/wallpaper.py:114 chwall/wallpaper.py:139 chwall/wallpaper.py:151
 #: chwall/wallpaper.py:166 chwall/wallpaper.py:197 chwall/wallpaper.py:215
+#: chwall/wallpaper.py:229
 msgid "No wallpaper path given"
 msgstr "Aucun chemin vers un fond d’écran donné"
 
@@ -590,11 +560,6 @@ msgstr "Erreur durant la récupération des espaces de travail XFCE"
 msgid "Error while trying to set XFCE wallpaper in {prop}"
 msgstr "Erreur durant la mise en place du fond d’écran XFCE dans {prop}"
 
-#: chwall/wallpaper.py:146
-#, python-brace-format
-msgid "Error while setting {desktop} {prop} property"
-msgstr "Erreur durant la configuration de la propriété {prop} de {desktop}"
-
 #: chwall/wallpaper.py:210
 msgid "Error while calling feh"
 msgstr "Erreur lors de l’appel à feh"
@@ -604,12 +569,7 @@ msgstr "Erreur lors de l’appel à feh"
 msgid "screensaver {prop}"
 msgstr "{prop} de l’écran de veille"
 
-#: chwall/wallpaper.py:234
-#, python-brace-format
-msgid "Converting non RGB picture {path}"
-msgstr "Conversion de l’image non RGB {path}"
-
-#: chwall/wallpaper.py:289
+#: chwall/wallpaper.py:299
 #, python-brace-format
 msgid ""
 "Catch {error} exception while downloading {picture}. Wait {time} seconds "
@@ -618,12 +578,12 @@ msgstr ""
 "Récupération de l’exception {error} durant le téléchargement de {picture}. "
 "Attente de {time} secondes avant de réessayer."
 
-#: chwall/wallpaper.py:298
+#: chwall/wallpaper.py:308
 #, python-brace-format
 msgid "Retry NOW to download {picture}"
 msgstr "Essaye MAINTENANT de télécharger {picture}"
 
-#: chwall/wallpaper.py:339
+#: chwall/wallpaper.py:349
 msgid ""
 "Impossible to build a new road map. It may be caused by a temporarily "
 "network error. Please try again later."
@@ -631,7 +591,7 @@ msgstr ""
 "Impossible de construire une nouvelle liste d’attente. Cela peut être dû à "
 "une erreur temporaire de réseau. Merci de réessayer ultérieurement."
 
-#: chwall/wallpaper.py:362
+#: chwall/wallpaper.py:372
 msgid ""
 "Impossible to get any picture at this time. It may be caused by a "
 "temporarily network error. Please try again later."
@@ -639,41 +599,20 @@ msgstr ""
 "Impossible de récupérer une image pour l’instant. Cela peut être dû à une "
 "erreur temporaire de réseau. Merci de réessayer ultérieurement."
 
-#: chwall/wallpaper.py:467
+#: chwall/wallpaper.py:477
 #, python-brace-format
 msgid "{title} by {author}"
 msgstr "{title} de {author}"
 
-#: chwall/wallpaper.py:470
+#: chwall/wallpaper.py:480
 #, python-brace-format
 msgid "{title} (on {source})"
 msgstr "{title} (sur {source})"
-
-#: chwall/daemon.py:77
-#, python-brace-format
-msgid "Last change was {minutes} minute and {seconds}s ago"
-msgid_plural "Last change was {minutes} minutes and {seconds}s ago"
-msgstr[0] ""
-"Le dernier changement a eu lieu il y a {minutes} minute et {seconds}s"
-msgstr[1] ""
-"Le dernier changement a eu lieu il y a {minutes} minutes et {seconds}s"
 
 #: chwall/daemon.py:82
 #, python-brace-format
 msgid "Last change was {seconds}s ago"
 msgstr "Le dernier changement a eu lieu il y a {seconds}s"
-
-#: chwall/daemon.py:89
-#, python-brace-format
-msgid "Next change in {minutes} minute and {seconds}s"
-msgid_plural "Next change in {minutes} minutes and {seconds}s"
-msgstr[0] "Prochain changement dans {minutes} minute et {seconds}s"
-msgstr[1] "Prochain changement dans {minutes} minutes et {seconds}s"
-
-#: chwall/daemon.py:94
-#, python-brace-format
-msgid "Next change in {seconds}s"
-msgstr "Prochain changement dans {seconds}s"
 
 #: chwall/daemon.py:105 chwall/daemon.py:108
 msgid "Daemon stopped"
@@ -682,21 +621,6 @@ msgstr "Service arrêté"
 #: chwall/daemon.py:111
 msgid "Daemon started"
 msgstr "Service démarré"
-
-#: chwall/daemon.py:118
-#, python-brace-format
-msgid "{daemon_state_label} (disabled)"
-msgstr "{daemon_state_label} (désactivé)"
-
-#: chwall/daemon.py:184
-#, python-brace-format
-msgid "Kill process {pid}"
-msgstr "Tuer le processus {pid}"
-
-#: chwall/daemon.py:187 chwall/daemon.py:209
-#, python-brace-format
-msgid "Sending process {pid} signal {sid}"
-msgstr "Envoi du signal {sid} au processus {pid}"
 
 #: chwall/daemon.py:247
 msgid "Exit signal received"
@@ -913,3 +837,73 @@ msgstr ""
 "\n"
 "Cette commande renvoie simplement la liste des urls d’origine de chaque\n"
 "fond d’écran.\n"
+
+#, python-brace-format
+#~ msgid "{number} cache entry has been removed."
+#~ msgid_plural "{number} cache entries have been removed."
+#~ msgstr[0] "{number} entrée du cache a été supprimée."
+#~ msgstr[1] "{number} entrées du cache ont été supprimées."
+
+#, python-brace-format
+#~ msgid "{number} broken picture currently in cache"
+#~ msgid_plural "{number} broken pictures currently in cache"
+#~ msgstr[0] "{number} image cassée actuellement dans le cache"
+#~ msgstr[1] "{number} images cassées actuellement dans le cache"
+
+#, python-brace-format
+#~ msgid "Picture cache use {size}"
+#~ msgstr "Le cache des images utilise {size}"
+
+#, python-brace-format
+#~ msgid "{label}, taken in {location}"
+#~ msgstr "{label}, prise à {location}"
+
+#, python-brace-format
+#~ msgid "Fetcher {module_name} does not exist"
+#~ msgstr "Le récupérateur {module_name} n’existe pas"
+
+#, python-brace-format
+#~ msgid "Retry NOW to connect to {module_name}"
+#~ msgstr "Essaye MAINTENANT de se connecter à {module_name}"
+
+#, python-brace-format
+#~ msgid "Remove {picture} as it's in block list"
+#~ msgstr "Supprime {picture} comme elle est sur la liste de blocage"
+
+#, python-brace-format
+#~ msgid "Error while setting {desktop} {prop} property"
+#~ msgstr "Erreur durant la configuration de la propriété {prop} de {desktop}"
+
+#, python-brace-format
+#~ msgid "Converting non RGB picture {path}"
+#~ msgstr "Conversion de l’image non RGB {path}"
+
+#, python-brace-format
+#~ msgid "Last change was {minutes} minute and {seconds}s ago"
+#~ msgid_plural "Last change was {minutes} minutes and {seconds}s ago"
+#~ msgstr[0] ""
+#~ "Le dernier changement a eu lieu il y a {minutes} minute et {seconds}s"
+#~ msgstr[1] ""
+#~ "Le dernier changement a eu lieu il y a {minutes} minutes et {seconds}s"
+
+#, python-brace-format
+#~ msgid "Next change in {minutes} minute and {seconds}s"
+#~ msgid_plural "Next change in {minutes} minutes and {seconds}s"
+#~ msgstr[0] "Prochain changement dans {minutes} minute et {seconds}s"
+#~ msgstr[1] "Prochain changement dans {minutes} minutes et {seconds}s"
+
+#, python-brace-format
+#~ msgid "Next change in {seconds}s"
+#~ msgstr "Prochain changement dans {seconds}s"
+
+#, python-brace-format
+#~ msgid "{daemon_state_label} (disabled)"
+#~ msgstr "{daemon_state_label} (désactivé)"
+
+#, python-brace-format
+#~ msgid "Kill process {pid}"
+#~ msgstr "Tuer le processus {pid}"
+
+#, python-brace-format
+#~ msgid "Sending process {pid} signal {sid}"
+#~ msgstr "Envoi du signal {sid} au processus {pid}"

@@ -42,6 +42,8 @@ objects:
 ---
 general:
   desktop: gnome
+  # Interface language: system, en, ru
+  language: system
   shared:
     path: /var/cache/last-wall
   sources:

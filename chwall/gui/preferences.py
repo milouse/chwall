@@ -551,6 +551,15 @@ class PrefDialog(Gtk.Dialog):
         genbox.set_border_width(10)
         genbox.set_spacing(10)
 
+        languages = [("system", _("System default")),
+                     ("en", "English"),
+                     ("ru", "Русский")]
+        prefbox = self.make_select_pref(
+            "general", "language",
+            _("Interface language (restart required)"),
+            languages, default="system")
+        genbox.pack_start(prefbox, False, False, 0)
+
         prefbox = self.make_toggle_pref(
             "general", "notify",
             _("Display notification when wallpaper changes"))

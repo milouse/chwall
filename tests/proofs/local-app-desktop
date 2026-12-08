@@ -3,9 +3,11 @@ Name=Chwall
 GenericName=Wallpaper Changer
 GenericName[es]=Seleccionador de fondo de pantalla
 GenericName[fr]=Changeur de fond d’écran
+GenericName[ru]=Смена обоев
 Comment=Main window of the Chwall wallpaper changer
 Comment[es]=Ventana principal del gestor de fondos Chwall
 Comment[fr]=Fenêtre principale du changeur de fond d’écran Chwall
+Comment[ru]=Главное окно программы смены обоев Chwall
 Exec=python -m chwall.gui.app
 Path={path}
 Icon=chwall
@@ -21,6 +23,7 @@ Path={path}
 Name=Next wallpaper
 Name[es]=Siguiente fondo
 Name[fr]=Fond d’écran suivant
+Name[ru]=Следующие обои
 
 [Desktop Action Previous]
 Exec=python -m chwall.client previous
@@ -28,6 +31,7 @@ Path={path}
 Name=Previous wallpaper
 Name[es]=Fondo anterior
 Name[fr]=Fond d’écran précédent
+Name[ru]=Предыдущие обои
 
 [Desktop Action Favorite]
 Exec=python -m chwall.client favorite
@@ -35,6 +39,7 @@ Path={path}
 Name=Favorite wallpaper
 Name[es]=Save as favorite
 Name[fr]=Enregistrer en tant que favori
+Name[ru]=Сохранить в избранное
 
 [Desktop Action Block]
 Exec=python -m chwall.client block
@@ -42,3 +47,4 @@ Path={path}
 Name=Block wallpaper
 Name[es]=Put on block list
 Name[fr]=Bloquer ce fond d’écran
+Name[ru]=Добавить в чёрный список
