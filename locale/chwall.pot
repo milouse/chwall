@@ -1,5 +1,5 @@
 # Chwall Translation Effort
-# Copyright (C) 2018-2024 Chwall volunteers
+# Copyright (C) 2018-2026 Chwall volunteers
 # This file is distributed under the same license as the Chwall package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Chwall 0.7.3\n"
 "Report-Msgid-Bugs-To: bugs@depar.is\n"
-"POT-Creation-Date: 2024-09-16 22:16+0200\n"
+"POT-Creation-Date: 2026-12-07 14:40+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,7 +16,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: chwall/gui/app.py:44 chwall/gui/app.py:200 chwall/gui/indicator.py:113
 #: chwall/gui/preferences.py:158
@@ -139,7 +138,7 @@ msgstr ""
 msgid "Enable"
 msgstr ""
 
-#: chwall/gui/preferences.py:490 chwall/gui/preferences.py:830
+#: chwall/gui/preferences.py:490 chwall/gui/preferences.py:840
 msgid "Remove"
 msgstr ""
 
@@ -151,39 +150,47 @@ msgstr ""
 msgid "Select a file"
 msgstr ""
 
-#: chwall/gui/preferences.py:556
+#: chwall/gui/preferences.py:554
+msgid "System default"
+msgstr ""
+
+#: chwall/gui/preferences.py:559
+msgid "Interface language (restart required)"
+msgstr ""
+
+#: chwall/gui/preferences.py:565
 msgid "Display notification when wallpaper changes"
 msgstr ""
 
-#: chwall/gui/preferences.py:564
+#: chwall/gui/preferences.py:573
 msgid "Time between each wallpaper change"
 msgstr ""
 
-#: chwall/gui/preferences.py:572
+#: chwall/gui/preferences.py:582
 msgid "Use Feh application"
 msgstr ""
 
-#: chwall/gui/preferences.py:574
+#: chwall/gui/preferences.py:584
 msgid "Desktop environment"
 msgstr ""
 
-#: chwall/gui/preferences.py:579
+#: chwall/gui/preferences.py:589
 msgid "Shared background path"
 msgstr ""
 
-#: chwall/gui/preferences.py:584
+#: chwall/gui/preferences.py:594
 msgid "Blur shared background"
 msgstr ""
 
-#: chwall/gui/preferences.py:589
+#: chwall/gui/preferences.py:599
 msgid "Favorites folder"
 msgstr ""
 
-#: chwall/gui/preferences.py:590
+#: chwall/gui/preferences.py:600
 msgid "Select a folder"
 msgstr ""
 
-#: chwall/gui/preferences.py:601
+#: chwall/gui/preferences.py:611
 msgid ""
 "\n"
 "You have two options to launch Chwall daemon when your user session starts:\n"
@@ -194,99 +201,80 @@ msgid ""
 "as it is the more classical way of doing so.\n"
 msgstr ""
 
-#: chwall/gui/preferences.py:612
+#: chwall/gui/preferences.py:622
 msgid ""
 "Launch Chwall daemon with an XDG autostart file when your session starts"
 msgstr ""
 
-#: chwall/gui/preferences.py:652
+#: chwall/gui/preferences.py:662
 msgid "Install the systemd service file before using it to start Chwall daemon"
 msgstr ""
 
-#: chwall/gui/preferences.py:654
+#: chwall/gui/preferences.py:664
 msgid "Create"
 msgstr ""
 
-#: chwall/gui/preferences.py:668
+#: chwall/gui/preferences.py:678
 msgid "Launch Chwall daemon with systemd when your session starts"
 msgstr ""
 
-#: chwall/gui/preferences.py:690
+#: chwall/gui/preferences.py:700
 msgid "Behavior"
 msgstr ""
 
-#: chwall/gui/preferences.py:697 chwall/gui/preferences.py:880
+#: chwall/gui/preferences.py:707 chwall/gui/preferences.py:890
 msgid "Daemon"
 msgstr ""
 
-#: chwall/gui/preferences.py:710
+#: chwall/gui/preferences.py:720
 msgid "Fetch a new wallpapers list the next time wallpaper change"
 msgstr ""
 
-#: chwall/gui/preferences.py:711
+#: chwall/gui/preferences.py:721
 msgid "Empty current pending list"
 msgstr ""
 
-#: chwall/gui/preferences.py:722
-#, python-brace-format
-msgid "{number} cache entry has been removed."
-msgid_plural "{number} cache entries have been removed."
-msgstr[0] ""
-msgstr[1] ""
-
-#: chwall/gui/preferences.py:732
+#: chwall/gui/preferences.py:742
 msgid "Cache cleanup"
 msgstr ""
 
-#: chwall/gui/preferences.py:757 chwall/gui/preferences.py:765
-#, python-brace-format
-msgid "{number} broken picture currently in cache"
-msgid_plural "{number} broken pictures currently in cache"
-msgstr[0] ""
-msgstr[1] ""
-
-#: chwall/gui/preferences.py:771
+#: chwall/gui/preferences.py:781
 msgid "Clear broken pictures"
 msgstr ""
 
-#: chwall/gui/preferences.py:784 chwall/gui/preferences.py:788
-#, python-brace-format
-msgid "Picture cache use {size}"
-msgstr ""
-
-#: chwall/gui/preferences.py:789
+#: chwall/gui/preferences.py:799
 msgid "Clear picture cache"
 msgstr ""
 
-#: chwall/gui/preferences.py:803
+#: chwall/gui/preferences.py:813
 msgid "X Display in use"
 msgstr ""
 
-#: chwall/gui/preferences.py:829
+#: chwall/gui/preferences.py:839
 msgid "Remove systemd service file"
 msgstr ""
 
-#: chwall/gui/preferences.py:841
+#: chwall/gui/preferences.py:851
 msgid "Log level"
 msgstr ""
 
-#: chwall/gui/preferences.py:853
+#: chwall/gui/preferences.py:863
 msgid "Blur radius of shared background"
 msgstr ""
 
-#: chwall/gui/preferences.py:857
+#: chwall/gui/preferences.py:867
 msgid "Use a monochrome status icon"
 msgstr ""
 
-#: chwall/gui/preferences.py:862
+#: chwall/gui/preferences.py:872
 msgid "Command to start your web browser"
 msgstr ""
 
-#: chwall/gui/preferences.py:873
+#: chwall/gui/preferences.py:883
 msgid "Cache management"
 msgstr ""
 
-#: chwall/gui/preferences.py:887
+#: chwall/gui/preferences.py:897
 msgid "Others"
 msgstr ""
 
@@ -369,13 +357,8 @@ msgid ""
 "required."
 msgstr ""
 
-#: chwall/fetcher/unsplash.py:41 chwall/wallpaper.py:468
+#: chwall/fetcher/unsplash.py:41 chwall/wallpaper.py:478
 msgid "Picture"
-msgstr ""
-
-#: chwall/fetcher/unsplash.py:50
-#, python-brace-format
-msgid "{label}, taken in {location}"
 msgstr ""
 
 #: chwall/fetcher/unsplash.py:76
@@ -516,11 +499,6 @@ msgstr ""
 msgid "Fetching pictures addresses…"
 msgstr ""
 
-#: chwall/wallpaper.py:43
-#, python-brace-format
-msgid "Fetcher {module_name} does not exist"
-msgstr ""
-
 #: chwall/wallpaper.py:48
 #, python-brace-format
 msgid "Fetching pictures list from {name} - Attempt {number}"
@@ -533,22 +511,13 @@ msgid ""
 "seconds before retrying."
 msgstr ""
 
-#: chwall/wallpaper.py:71
-#, python-brace-format
-msgid "Retry NOW to connect to {module_name}"
-msgstr ""
-
 #: chwall/wallpaper.py:73
 msgid "Switch to next picture provider or exit"
 msgstr ""
 
-#: chwall/wallpaper.py:97
-#, python-brace-format
-msgid "Remove {picture} as it's in block list"
-msgstr ""
-
 #: chwall/wallpaper.py:114 chwall/wallpaper.py:139 chwall/wallpaper.py:151
 #: chwall/wallpaper.py:166 chwall/wallpaper.py:197 chwall/wallpaper.py:215
+#: chwall/wallpaper.py:229
 msgid "No wallpaper path given"
 msgstr ""
 
@@ -561,11 +530,6 @@ msgstr ""
 msgid "Error while trying to set XFCE wallpaper in {prop}"
 msgstr ""
 
-#: chwall/wallpaper.py:146
-#, python-brace-format
-msgid "Error while setting {desktop} {prop} property"
-msgstr ""
-
 #: chwall/wallpaper.py:210
 msgid "Error while calling feh"
 msgstr ""
@@ -575,67 +539,43 @@ msgstr ""
 msgid "screensaver {prop}"
 msgstr ""
 
-#: chwall/wallpaper.py:234
-#, python-brace-format
-msgid "Converting non RGB picture {path}"
-msgstr ""
-
-#: chwall/wallpaper.py:289
+#: chwall/wallpaper.py:299
 #, python-brace-format
 msgid ""
 "Catch {error} exception while downloading {picture}. Wait {time} seconds "
 "before retrying."
 msgstr ""
 
-#: chwall/wallpaper.py:298
+#: chwall/wallpaper.py:308
 #, python-brace-format
 msgid "Retry NOW to download {picture}"
 msgstr ""
 
-#: chwall/wallpaper.py:339
+#: chwall/wallpaper.py:349
 msgid ""
 "Impossible to build a new road map. It may be caused by a temporarily "
 "network error. Please try again later."
 msgstr ""
 
-#: chwall/wallpaper.py:362
+#: chwall/wallpaper.py:372
 msgid ""
 "Impossible to get any picture at this time. It may be caused by a "
 "temporarily network error. Please try again later."
 msgstr ""
 
-#: chwall/wallpaper.py:467
+#: chwall/wallpaper.py:477
 #, python-brace-format
 msgid "{title} by {author}"
 msgstr ""
 
-#: chwall/wallpaper.py:470
+#: chwall/wallpaper.py:480
 #, python-brace-format
 msgid "{title} (on {source})"
 msgstr ""
 
-#: chwall/daemon.py:77
-#, python-brace-format
-msgid "Last change was {minutes} minute and {seconds}s ago"
-msgid_plural "Last change was {minutes} minutes and {seconds}s ago"
-msgstr[0] ""
-msgstr[1] ""
-
 #: chwall/daemon.py:82
 #, python-brace-format
 msgid "Last change was {seconds}s ago"
-msgstr ""
-
-#: chwall/daemon.py:89
-#, python-brace-format
-msgid "Next change in {minutes} minute and {seconds}s"
-msgid_plural "Next change in {minutes} minutes and {seconds}s"
-msgstr[0] ""
-msgstr[1] ""
-
-#: chwall/daemon.py:94
-#, python-brace-format
-msgid "Next change in {seconds}s"
 msgstr ""
 
 #: chwall/daemon.py:105 chwall/daemon.py:108
@@ -644,21 +584,6 @@ msgstr ""
 
 #: chwall/daemon.py:111
 msgid "Daemon started"
-msgstr ""
-
-#: chwall/daemon.py:118
-#, python-brace-format
-msgid "{daemon_state_label} (disabled)"
-msgstr ""
-
-#: chwall/daemon.py:184
-#, python-brace-format
-msgid "Kill process {pid}"
-msgstr ""
-
-#: chwall/daemon.py:187 chwall/daemon.py:209
-#, python-brace-format
-msgid "Sending process {pid} signal {sid}"
 msgstr ""
 
 #: chwall/daemon.py:247

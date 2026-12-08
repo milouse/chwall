@@ -33,13 +33,32 @@ Mate, KDE Plasma), Sway and anything accepting feh.
 
 * Install
 
-You must have previously installed GTK gi python library. This is very
-often already packaged for your distribution, in ~python-gobject~ on
-Archlinux or ~python3-gi~ for Debian based distributions.
+~pyproject.toml~ declares Python runtime dependencies. Chwall also needs
+system packages for GTK, AppIndicator, image conversion, translations and
+desktop integration.
+
+On Arch Linux or Debian/Ubuntu, install all dependencies, build as your
+regular user, then install Chwall:
 
 #+begin_src shell
+sudo make install-deps
+make build test
 sudo make install
 #+end_src
+
+To build and test without installing Chwall:
+
+#+begin_src shell
+sudo make install-deps
+make build test
+#+end_src
+
+For other distributions, install equivalents of:
+
+- Python 3, PyGObject, GTK 3, AppIndicator 3
+- cssselect, lxml, Pillow, pyxdg, PyYAML, requests
+- build, flit-core, installer
+- GraphicsMagick, gettext, desktop-file-utils, gtk-update-icon-cache
 
 There is also two AUR packages for archlinux:
 - [[https://aur.archlinux.org/packages/chwall][chwall]] (stable version)
@@ -63,6 +82,9 @@ responsible to change the wallpaper at given interval of time.
 After a system-wide installation, you should find a icon among your
 other programs, which starts ~chwall-app~. From there, you'll be able to
 access the preferences window to customize the behavior of chwall.
+
+The interface language can be selected in Preferences → General. System
+default, English and Russian are supported. Restart Chwall after changing it.
 
 You can also interact with the daemon through the system tray icon
 ~chwall-icon~, which also let you customize Chwall with the preferences
